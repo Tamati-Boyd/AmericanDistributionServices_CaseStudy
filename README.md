@@ -124,7 +124,9 @@ Model view
 | Costs | Cost per pallet, fuel surcharge, linehaul per pallet by year and month |
 
 
-<img width="800" height="449" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />
+<!--<img width="800" height="449" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />-->
+
+<img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
 
 Executive Overview Dashboard
 
