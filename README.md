@@ -2,7 +2,7 @@
 
 A portfolio project: a synthetic B2B third-party logistics (3PL) database built in SQL Server, analyzed in a six-page Power BI dashboard.
 
-[Case study: ](https://githuyb.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/American Distribution Services Analysis Case Study.pdf)  |  **Dashboard screenshots:** [link or /images]
+Case study: [Link](https://githuyb.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/AmericanDistributionServicesAnalysis_CaseStudy.pdf)  |  **Dashboard screenshots:** [link or /images]
 
 > **All data is AI-generated and fictional.** Patterns in the results (fuel cycles, inflation, client margins, facility costs) come from the rules in the generator, not from real-world behavior.
 
