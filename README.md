@@ -121,6 +121,8 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 | Costs | Cost per pallet, fuel surcharge, linehaul per pallet by year and month |
 
 ![Executive Overview](images/Executive_Overview.jpg)
+<img width="1000" height="562" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />
+
 
 ## Limitations
 
