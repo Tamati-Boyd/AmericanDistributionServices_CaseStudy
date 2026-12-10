@@ -2,7 +2,7 @@
 
 A portfolio project: a synthetic B2B third-party logistics (3PL) database built in SQL Server, analyzed in a six-page Power BI dashboard.
 
-**Case study:** [link]  |  **Dashboard screenshots:** [link or /images]
+[Case study:](American Distribution Services Analysis Case Study.pdf)  |  **Dashboard screenshots:** [link or /images]
 
 > **All data is AI-generated and fictional.** Patterns in the results (fuel cycles, inflation, client margins, facility costs) come from the rules in the generator, not from real-world behavior.
 
@@ -105,9 +105,9 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 - `Dim_Date` is a DAX calendar (2023 to 2026) marked as the date table, with auto date/time turned off. It has one active relationship to billing date and two inactive ones (ship date, delivery date).
 - A month-completeness flag on the date table keeps the partial November out of trend charts.
 
-![Model view]
-<img width="1000" height="896" alt="Star Schema" src="https://github.com/user-attachments/assets/553f248e-5c39-4fa5-9b32-09165926075a" />
 
+<img width="800" height="717" alt="Star Schema" src="https://github.com/user-attachments/assets/553f248e-5c39-4fa5-9b32-09165926075a" />
+Model view
 
 **Measures** (kept in a measures table): revenue, cost, gross profit and margin, shipments, pallets, cost per pallet, transportation and fulfillment cost, transport share, TL cost per mile, linehaul per pallet, fuel surcharge %, four on-time rates (shipments or orders, shipped or delivered), active clients, top 10 client share, product revenue/profit/margin, and prior-year comparisons.
 
@@ -122,9 +122,9 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 | Service Performance | On-time trends, by service level, mode, and carrier |
 | Costs | Cost per pallet, fuel surcharge, linehaul per pallet by year and month |
 
-![Executive Overview]
-<img width="1000" height="562" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />
 
+<img width="800" height="449" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />
+Executive Overview
 
 ## Limitations
 
