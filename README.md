@@ -120,7 +120,7 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 | Service Performance | On-time trends, by service level, mode, and carrier |
 | Costs | Cost per pallet, fuel surcharge, linehaul per pallet by year and month |
 
-![Executive Overview](images/executive.png)
+![Executive Overview](images/Executive_Overview.jpg)
 
 ## Limitations
 
@@ -129,9 +129,3 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 - Order lines total 1.24M, below the original 3 to 5 million target, because the product catalog has 495 items.
 - The dashboard uses imported views for portability; a production version would use a governed semantic model and live source feeds.
 - Shipment-event data (73,725 departure delays, 41,900 delivery delays) is in the database but not in the Power BI model.
-
-## How to reproduce
-
-1. Create the database and run the schema, generation, cost, and view scripts in order [list script names].
-2. Run the validation script and confirm all 13 checks pass.
-3. Open the .pbix and point the data source at your SQL Server instance.
