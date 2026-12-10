@@ -2,7 +2,7 @@
 
 American Distribution Services is a fictional business-to-business (B2B) third-party logistics (3PL) provider operating 20 facilities across the United States. The company serves 250 clients across 12 industries and partners with 12 contracted carriers to manage transportation and shipping operations.
 
-Case study: [Link](https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/AmericanDistributionServicesAnalysis_CaseStudy.pdf)  |  **Dashboard screenshots:** [link or /images]
+Case study: [Link](https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/ADS_CaseStudy.pdf)  |  **Dashboard screenshots:** [link or /images]
 
 > **All data is AI-generated and fictional.** Patterns in the results (fuel cycles, inflation, client margins, facility costs) come from the rules in the generator, not from real-world behavior.
 
