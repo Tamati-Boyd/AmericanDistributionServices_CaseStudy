@@ -1,6 +1,6 @@
 # American Distribution Services (ADS): 3PL Operations Analysis
 
-A portfolio project: a synthetic B2B third-party logistics (3PL) database built in SQL Server, analyzed in a six-page Power BI dashboard.
+American Distribution Services is a fictional business-to-business (B2B) third-party logistics (3PL) provider operating 20 facilities across the United States. The company serves 250 clients across 12 industries and partners with 12 contracted carriers to manage transportation and shipping operations.
 
 Case study: [Link](https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/AmericanDistributionServicesAnalysis_CaseStudy.pdf)  |  **Dashboard screenshots:** [link or /images]
 
