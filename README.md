@@ -36,9 +36,9 @@ Period: January 2023 to October 2026.
 ## Repository contents
 
 ```
-/sql        schema, data generation, cost and billing scripts, views, validation checks   [fill in names]
 /powerbi    ADS dashboard (.pbix)
 /images     dashboard and model screenshots
+ADS_CaseStudy.pdf  The complete case study with analysis, findings, and recommendations.
 README.md
 ```
 
