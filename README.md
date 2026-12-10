@@ -42,7 +42,7 @@ Period: January 2023 to October 2026.
 README.md
 ```
 
-## Database (ADS_v2)
+## Database (ADS)
 
 | Table | Rows |
 |---|---|
@@ -105,7 +105,9 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 - `Dim_Date` is a DAX calendar (2023 to 2026) marked as the date table, with auto date/time turned off. It has one active relationship to billing date and two inactive ones (ship date, delivery date).
 - A month-completeness flag on the date table keeps the partial November out of trend charts.
 
-![Model view](images/model.png)
+![Model view]
+<img width="1000" height="896" alt="Star Schema" src="https://github.com/user-attachments/assets/553f248e-5c39-4fa5-9b32-09165926075a" />
+
 
 **Measures** (kept in a measures table): revenue, cost, gross profit and margin, shipments, pallets, cost per pallet, transportation and fulfillment cost, transport share, TL cost per mile, linehaul per pallet, fuel surcharge %, four on-time rates (shipments or orders, shipped or delivered), active clients, top 10 client share, product revenue/profit/margin, and prior-year comparisons.
 
@@ -120,7 +122,7 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 | Service Performance | On-time trends, by service level, mode, and carrier |
 | Costs | Cost per pallet, fuel surcharge, linehaul per pallet by year and month |
 
-![Executive Overview](images/Executive_Overview.jpg)
+![Executive Overview]
 <img width="1000" height="562" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />
 
 
