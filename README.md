@@ -2,7 +2,7 @@
 
 A portfolio project: a synthetic B2B third-party logistics (3PL) database built in SQL Server, analyzed in a six-page Power BI dashboard.
 
-[Case study:](American Distribution Services Analysis Case Study.pdf)  |  **Dashboard screenshots:** [link or /images]
+[Case study: ](https://githuyb.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/American Distribution Services Analysis Case Study.pdf)  |  **Dashboard screenshots:** [link or /images]
 
 > **All data is AI-generated and fictional.** Patterns in the results (fuel cycles, inflation, client margins, facility costs) come from the rules in the generator, not from real-world behavior.
 
@@ -107,6 +107,7 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 
 
 <img width="800" height="717" alt="Star Schema" src="https://github.com/user-attachments/assets/553f248e-5c39-4fa5-9b32-09165926075a" />
+
 Model view
 
 **Measures** (kept in a measures table): revenue, cost, gross profit and margin, shipments, pallets, cost per pallet, transportation and fulfillment cost, transport share, TL cost per mile, linehaul per pallet, fuel surcharge %, four on-time rates (shipments or orders, shipped or delivered), active clients, top 10 client share, product revenue/profit/margin, and prior-year comparisons.
@@ -124,7 +125,8 @@ Model view
 
 
 <img width="800" height="449" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />
-Executive Overview
+
+Executive Overview Dashboard
 
 ## Limitations
 
