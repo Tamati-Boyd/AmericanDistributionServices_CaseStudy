@@ -1,9 +1,6 @@
-<img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
-
-
 # American Distribution Services (ADS)
 
-## Project Images
+## Project Dashboard Images
 
 <table>
   <tr>
@@ -12,10 +9,10 @@
       <img width="40%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
     </td>
     <td align="center">
-      <img width="40%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Clients_and_Industries.JPG">
+      <img width="40%"  alt="Clients and Industries" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Clients_and_Industries.JPG">
     </td>
     <td align="center">
-      <img src="images/image3.png" width="100%" />
+      <img width="40%"  alt="Products" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Products.JPG">
     </td>
   </tr>
   <tr>
