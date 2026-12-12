@@ -4,8 +4,7 @@
 
 <table>
   <tr>
-    <td align="center">
-      Executive Overview                                                    
+    <td align="center">Executive Overview                                                    
       <img width="40%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
     </td>
     <td align="center">
