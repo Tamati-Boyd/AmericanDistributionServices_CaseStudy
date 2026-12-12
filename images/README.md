@@ -5,24 +5,24 @@
 <table>
   <tr>
     <td align="center">Executive Overview                                                    
-      <img width="80%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
+      <img width="100%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
     </td>
     <td align="center">Clients and Industries                
-      <img width="80%"  alt="Clients and Industries" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Clients_and_Industries.JPG">
+      <img width="100%"  alt="Clients and Industries" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Clients_and_Industries.JPG">
     </td>
-    <td align="center">Products                    
-      <img width="80%"  alt="Products" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Products.JPG">
+    <td align="center">Product Performance                     
+      <img width="100%"  alt="Products" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Products.JPG">
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <img src="images/image4.png" width="100%" />
+    <td align="center">Facility Performance             
+      <img width="100%"  alt="Facility Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Facilities.JPG">
+    </td>
+    <td align="center">Service Performance                  
+      <img width="100%"  alt="Service Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Service_Performance.JPG">
     </td>
     <td align="center">
-      <img src="images/image5.png" width="100%" />
-    </td>
-    <td align="center">
-      <img src="images/image6.png" width="100%" />
+      <img width="100%"  alt="Service Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Service_Performance.JPG">
     </td>
   </tr>
 </table>
