@@ -21,8 +21,8 @@
     <td align="center">Service Performance                  
       <img width="100%"  alt="Service Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Service_Performance.JPG">
     </td>
-    <td align="center">
-      <img width="100%"  alt="Service Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Service_Performance.JPG">
+    <td align="center">Cost Analysis                  
+      <img width="100%"  alt="Cost Analysis" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Costs.JPG">
     </td>
   </tr>
 </table>
