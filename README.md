@@ -2,7 +2,7 @@
 
 American Distribution Services is a fictional business-to-business (B2B) third-party logistics (3PL) provider operating 20 facilities across the United States. The company serves 250 clients across 12 industries and partners with 12 contracted carriers to manage transportation and shipping operations.
 
-Case study: [Link](https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/ADS_CaseStudy.pdf)  |  **Dashboard screenshots:** [link or /images]
+Case study: [Link](https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/docs/ADS_CaseStudy.pdf)  |  **Dashboard screenshots:** [link or /images]
 
 > **All data is AI-generated and fictional.** Patterns in the results (fuel cycles, inflation, client margins, facility costs) come from the rules in the generator, not from real-world behavior.
 
@@ -106,7 +106,7 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 - A month-completeness flag on the date table keeps the partial November out of trend charts.
 
 Model view               
-<img width="800"  alt="Data Model" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Star_Schema.JPG">
+<img width="800"  alt="Data Model" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/images/Star_Schema.JPG">
 
 
 
@@ -126,7 +126,7 @@ Model view
 
 <!--<img width="800" height="449" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />-->
 Executive Overview Dashboard
-<img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
+<img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/images/Executive_Overview.JPG">
 
 
 
