@@ -5,13 +5,13 @@
 <table>
   <tr>
     <td align="center">Executive Overview                                                    
-      <img width="40%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
+      <img width="80%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Executive_Overview.JPG">
     </td>
     <td align="center">
-      <img width="40%"  alt="Clients and Industries" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Clients_and_Industries.JPG">
+      <img width="80%"  alt="Clients and Industries" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Clients_and_Industries.JPG">
     </td>
     <td align="center">
-      <img width="40%"  alt="Products" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Products.JPG">
+      <img width="80%"  alt="Products" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/images/Products.JPG">
     </td>
   </tr>
   <tr>
