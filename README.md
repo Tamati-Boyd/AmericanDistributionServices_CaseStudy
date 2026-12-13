@@ -33,14 +33,6 @@ Period: January 2023 to October 2026.
 - SQL Server 2025: schema design, data generation, validation
 - Power BI Desktop: data model, DAX measures, dashboard
 
-## Repository contents
-
-```
-/powerbi    ADS dashboard (.pbix)
-/assets/images     dashboard and model screenshots
-/assets/docs/ADS_CaseStudy.pdf  The complete case study with analysis, findings, and recommendations.
-README.md
-```
 
 ## Database (ADS)
 
