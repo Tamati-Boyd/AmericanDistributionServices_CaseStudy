@@ -58,9 +58,9 @@ Reporting views: `vw_ClientDim`, `vw_ShipmentFact`, `vw_OrderFact`, `vw_Allocati
 ## Key design decisions
 
 **Orders and shipments**
-- Service level is the speed tier requested on the order. Shipment mode (TL or LTL) is set by the load: TL at 10,000 lb or 12 pallets and above.
+- Service level is the speed tier requested on the order. Shipment mode (Trailer Load (TL) or Less than a Load (LTL) is set by the load: TL at 10,000 lb or 12 pallets and above.
 - Carriers are matched to mode. Each shipment belongs to one client.
-- Shipments consolidate orders only for the same client, facility, ship-to location and ship date. About 45% of orders are eligible. Trucks are capped at 44,000 lb and 26 pallets, and about 3% of lines ship in two parts.
+- Shipments consolidate orders only for the same client, facility, ship-to location and ship date. About 45% of orders are eligible. Trucks are capped at 44,000 lb and/or 26 pallets, and about 3% of lines ship in two parts.
 - Only fulfilled orders ship (97.66% fulfilled, 1.6% cancelled, 0.75% open).
 
 **Transit and delivery**
@@ -77,14 +77,11 @@ Reporting views: `vw_ClientDim`, `vw_ShipmentFact`, `vw_OrderFact`, `vw_Allocati
 - Revenue and cost are dated by billing date, which equals the delivery date. Order counts use the order date.
 - Deliveries are capped at 2026-11-06, so November 2026 is excluded from monthly trends.
 
-**Other**
-- Hash-based randomization uses `HASHBYTES`, since `CHECKSUM` clustered badly on sequential integers.
-- Product-level profit (`vw_AllocationFact`) allocates transport cost by weight share and fulfillment cost by pallet share.
 
 ## Validation
 
 - 13 integrity checks in SQL, all passing.
-- Product-level gross profit reconciles to shipment-level gross profit within $0.03 on $203.7M (no filters).
+- Product-level gross profit reconciles to shipment-level gross profit within $0.03 on $203.7M with no filters.
 - Power BI totals were checked against SQL: revenue $1,290,063,497, margin 15.8%, 808K shipments.
 - 246 of 250 clients and 488 of 495 products appear in the shipment data (four clients with no shipments; seven products never ordered).
 - One product name (Motor Drive Unit M486) maps to two product IDs, so product visuals use a ProductID-based label.
@@ -94,8 +91,8 @@ Reporting views: `vw_ClientDim`, `vw_ShipmentFact`, `vw_OrderFact`, `vw_Allocati
 Three fact tables at different grains (shipments, orders, product allocations) share conformed dimensions for client, facility, date, ship-to location, service level, carrier, and product.
 
 - 17 one-to-many, single-direction relationships.
-- `Dim_Date` is a DAX calendar (2023 to 2026) marked as the date table, with auto date/time turned off. It has one active relationship to billing date and two inactive ones (ship date, delivery date).
-- A month-completeness flag on the date table keeps the partial November out of trend charts.
+- `Dim_Date` is a DAX calendar (2023 to 2026) marked as the date table, with auto date/time turned off.
+- A month-completeness flag on the date table keeps the partial November out of trend charts (mentioned is **Dates** above).
 
 Model view               
 <img width="800"  alt="Data Model" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/images/Star_Schema.JPG">
@@ -121,11 +118,3 @@ Executive Overview Dashboard
 <img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/images/Executive_Overview.JPG">
 
 
-
-## Limitations
-
-- Fictional, generated data (see above).
-- Fulfillment cost is a simplified per-shipment allocation with no inventory holding (about 7% of total cost).
-- Order lines total 1.24M, below the original 3 to 5 million target, because the product catalog has 495 items.
-- The dashboard uses imported views for portability; a production version would use a governed semantic model and live source feeds.
-- Shipment-event data (73,725 departure delays, 41,900 delivery delays) is in the database but not in the Power BI model.
