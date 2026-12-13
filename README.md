@@ -95,7 +95,7 @@ Three fact tables at different grains (shipments, orders, product allocations) s
 - A month-completeness flag on the date table keeps the partial November out of trend charts (mentioned is **Dates** above).
 
 Model view               
-<img width="800"  alt="Data Model" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/images/Star_Schema.JPG">
+<img width="800"  alt="Data Model" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Star_Schema.JPG">
 
 
 
@@ -115,6 +115,6 @@ Model view
 
 <!--<img width="800" height="449" alt="Executive_Overview" src="https://github.com/user-attachments/assets/7316a75d-42a1-44cb-a4b7-5a4ecd003f5c" />-->
 Executive Overview Dashboard
-<img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/assets/images/Executive_Overview.JPG">
+<img width="800"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Executive_Overview.JPG">
 
 
